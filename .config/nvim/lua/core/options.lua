@@ -116,4 +116,4 @@ opt.undodir = dirs.undo
 -- Neovim's 'shada' (Shared Data) is the modern 'viminfo'
 -- It already saves to stdpath('state')/shada/main.shada by default.
 -- If you want to explicitly move it to your custom 'dirs' folder:
-opt.shada:append({ n = state_dir .. '/shada/main.shada' })
+opt.shada:append("n" .. state_dir .. "/shada/main.shada")
